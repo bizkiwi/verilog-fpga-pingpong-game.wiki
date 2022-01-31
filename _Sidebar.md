@@ -24,6 +24,8 @@
 
 ## [Testing    ](#testing) ##
 
+## [List of Figures ](#list-of-figures) ##
+
 ## [Conclusion    ](#conclusion) ##
 
 ## [References    ](#references) ##
