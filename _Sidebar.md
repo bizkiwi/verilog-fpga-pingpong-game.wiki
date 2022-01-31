@@ -4,6 +4,8 @@
 
 ## [Requirements    ](#requirements) ##
 
+## [Research    ](#research) ##
+
 ## [Methodology    ](#methodology) ##
 
 ## [Version 0.500 Pre-release ](#version-0500-pre-release) ##
