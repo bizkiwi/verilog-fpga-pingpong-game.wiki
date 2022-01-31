@@ -21,7 +21,7 @@ The following specification was provided in the project requirements document:
 
 The requirements specification was transcribed into an overall State Machine diagram as a method for gaining understanding of what work needed to be done.
 
-![Digilent Basys 3 FPGA Board](https://github.com/bizkiwi/verilog-fpga-pingpong-game/blob/main/docs/digilent-basys-3-fpga-board.jpg)
+![Pingpong State Machine Diagram](https://github.com/bizkiwi/verilog-fpga-pingpong-game/blob/main/docs/pingpong-game-state-machine-diagram.jpg)
 
 
 ## References
