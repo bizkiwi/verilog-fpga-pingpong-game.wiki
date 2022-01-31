@@ -118,6 +118,9 @@ This project proved to be a useful exercise for learning how to design, implemen
 The project was completed and functioned correctly as per the provided requirement specifications.
 
 
+## Resources
+
+
 ## List of Figures
 **All photographs, diagrams and screenshots are by the author unless otherwise indicated.**
 
