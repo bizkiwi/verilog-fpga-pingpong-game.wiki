@@ -166,5 +166,7 @@ This project was originally completed by **Stephen Julian** in June 2019 as an A
 ## Appendices
 
 ### Appendix A: Verilog Source Code
+
 [Verilog Constraints File](https://github.com/bizkiwi/verilog-fpga-pingpong-game/blob/main/pingpong_basys3.xdc)
+
 [Verilog Program File](https://github.com/bizkiwi/verilog-fpga-pingpong-game/blob/main/pingpong_basys3_v3.v)
