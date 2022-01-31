@@ -119,6 +119,28 @@ The project was completed and functioned correctly as per the provided requireme
 
 
 ## Resources
+**Additional resources about FPGA for further study:**
+
+FPGAs General Talk
+https://www.youtube.com/watch?v=gUsHwi4M4xE
+
+Programming FPGA with ISE
+https://www.youtube.com/watch?v=eLOLBYxLXcE
+
+BASYS2 using ISE explanation of the board
+https://www.youtube.com/watch?v=6_GxkslqbcU
+
+Fabrication of IC Circuits - How an IC is made
+https://www.youtube.com/watch?v=35jWSQXku74
+
+Half Adder Example Vivado
+https://www.youtube.com/watch?v=aPDT0sPr4jE#t=459.661006
+
+How to Program Basys3
+https://reference.digilentinc.com/learn/programmable-logic/tutorials/basys-3-programming-guide/start
+
+Getting Started with Basys3
+https://reference.digilentinc.com/learn/programmable-logic/tutorials/basys-3-getting-started/start
 
 
 ## List of Figures
