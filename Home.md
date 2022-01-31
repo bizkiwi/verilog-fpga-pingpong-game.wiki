@@ -20,7 +20,7 @@ The following specification was provided in the project requirements document:
 
 
 ## Research
-
+N/A
 
 ## Methodology
 
@@ -65,30 +65,28 @@ If Player 1 presses their button when the “ball” was on the left-most LED:
 
 
 **Buttons**
-
 Either player can start the game by pressing his or her button.
 The game is considered over once a player has won 10 rounds - making them the overall winner of the game. At this point the player score counters both revert back to zero and the next time a player presses their button the first round of an entirely new game will commence.
 
 
 **Game Speed**
-
 In regards to the requirements specifying that the game speeds up, this has been interpreted as meaning that the game speed increases at the beginning of each new round. This is as opposed to increasing the game speed throughout the duration of each round in the game.
 
 
 **Button Player 1 **(Momentary push button)
-
 Player 1 is only permitted to press the player one button while LED LD15 is illuminated. Pressing the button at any other time will immediately result in Player 2 winning the round of the game.
 
 
 **Button Player 2** (Momentary push button)
-
 Player 2 is only permitted to press the player one button while LED LD0 is illuminated. Pressing the button at any other time will immediately result in Player 1 winning the round of the game.
 
 
 ## Cloud Services
+N/A
 
 
 ## Integrations
+N/A
 
 
 ## Features Wish List
@@ -97,12 +95,14 @@ The attachment of a piezoelectric buzzer or speaker to an output interface of th
 
 
 ## Changes Log
+N/A
 
 
 ## Parts List
 
 
 ## Getting Started
+Before starting, read the original **[Project Report](https://drive.google.com/file/d/1WB_GwKpUb5JeYFZucEaKK7qPAn95BG8X/view?usp=sharing)** to access more complete documentation than this Wiki otherwise provides.
 
 
 ## Testing
