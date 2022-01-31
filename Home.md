@@ -73,7 +73,7 @@ The game is considered over once a player has won 10 rounds - making them the ov
 In regards to the requirements specifying that the game speeds up, this has been interpreted as meaning that the game speed increases at the beginning of each new round. This is as opposed to increasing the game speed throughout the duration of each round in the game.
 
 
-**Button Player 1 **(Momentary push button)
+**Button Player 1** (Momentary push button)
 Player 1 is only permitted to press the player one button while LED LD15 is illuminated. Pressing the button at any other time will immediately result in Player 2 winning the round of the game.
 
 
