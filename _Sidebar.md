@@ -2,6 +2,8 @@
 
 ## [Introduction    ](#introduction) ##
 
+## [Motivation    ](#motivation) ##
+
 ## [Requirements    ](#requirements) ##
 
 ## [Research    ](#research) ##
@@ -18,7 +20,7 @@
 
 ## [Changes Log    ](#changes-log) ##
 
-## [Parts List    ](#parts-list) ##
+## [Bill of Materials (BOM)    ](#bill-of-materials-bom) ##
 
 ## [Getting Started    ](#getting-started) ##
 
