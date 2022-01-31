@@ -4,6 +4,8 @@
 
 Design and implementation of an electronic game using **Verilog** and the **Basys3 Field Programmable Gate Array (FPGA)** kit.
 
+![Digilent Basys 3 FPGA Board](https://github.com/bizkiwi/verilog-fpga-pingpong-game/blob/main/docs/digilent-basys-3-fpga-board.jpg)
+
 
 ## References
 
