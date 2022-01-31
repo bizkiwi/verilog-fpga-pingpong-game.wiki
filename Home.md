@@ -118,6 +118,10 @@ This project proved to be a useful exercise for learning how to design, implemen
 The project was completed and functioned correctly as per the provided requirement specifications.
 
 
+## List of Figures
+**All photographs, diagrams and screenshots are by the author unless otherwise indicated.**
+
+
 ## References
 
 This project was originally completed by **Stephen Julian** in June 2019 as an Assignment for his Embedded Systems paper during study for a **Bachelor of Engineering Technology (Electrical)** degree. This GitHub repository delivers on the intention to publish the project work under the **[MIT Licence](https://choosealicense.com/licenses/mit/)**.
