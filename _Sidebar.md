@@ -8,7 +8,7 @@
 
 ## [Methodology    ](#methodology) ##
 
-## [Version 0.500 Pre-release ](#version-0500-pre-release) ##
+## [Verilog Source Code ](#verilog-source-code) ##
 
 ## [Cloud Services    ](#cloud-services) ##
 
