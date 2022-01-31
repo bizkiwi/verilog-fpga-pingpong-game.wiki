@@ -24,6 +24,12 @@ The requirements specification was transcribed into an overall State Machine dia
 ![Pingpong State Machine Diagram](https://github.com/bizkiwi/verilog-fpga-pingpong-game/blob/main/docs/pingpong-game-state-machine-diagram.jpg)
 
 
+## Conclusion
+
+This project proved to be a useful exercise for learning how to design, implement and test an FPGA circuit working with an FPGA development board.
+The project was completed and functioned correctly as per the provided requirement specifications.
+
+
 ## References
 
 **[Project Report](https://drive.google.com/file/d/1WB_GwKpUb5JeYFZucEaKK7qPAn95BG8X/view?usp=sharing)** (~3.6 MB PDF, 31 pages)
