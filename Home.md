@@ -29,9 +29,10 @@ The requirements specification was transcribed into an overall State Machine Dia
 ### Game Rules
 
 **Starting the Game:**
-* Any player can start a game round by pressing his or her button at which point the “ball” is shown as an illuminated LED heading toward the other player’s side of the board. 
-* When Player 1 starts the game round by pressing their button the “ball” will first appear as the LED LD04 (W18) illuminated and heading toward Player 2’s side of the board.
-* When Player 2 starts the game round by pressing their button the “ball” will first appear as the LED LD03 (V19) illuminated and heading toward Player 1’s side of the board.
+1. Any player can start a game round by pressing his or her button at which point the “ball” is shown as an illuminated LED heading toward the other player’s side of the board. 
+2. When Player 1 starts the game round by pressing their button the “ball” will first appear as the LED LD04 (W18) illuminated and heading toward Player 2’s side of the board.
+3. When Player 2 starts the game round by pressing their button the “ball” will first appear as the LED LD03 (V19) illuminated and heading toward Player 1’s side of the board.
+
 
 **Player One's Turn**
 
@@ -43,6 +44,7 @@ Supposing Player 2 has started the game round by pressing their button:
 5. The ball moves to the left once more. LD06 (U14) is dimmed and LED LD07 (V14) is illuminated. 
 6. At this point Player 1 must quickly press their button before a timer expires. If the button is not pressed within this time frame then Player 2 wins the round and a point is added to their score.
 7. After a round has been won by a player the next round can be started by either player by pressing their button.
+
 
 **Player Two's Turn**
 
@@ -56,30 +58,53 @@ If Player 1 presses their button when the “ball” was on the left-most LED:
 7. The ball moves to the right once more. LD01 (E19) is dimmed and LED LD00 (U16) is illuminated. 
 8. At this point Player 2 must quickly press their button before a timer expires. If the button is not pressed within this time frame then they lose the round and Player 1 scores a point.
 
+
 **Buttons**
+
 Either player can start the game by pressing his or her button.
 The game is considered over once a player has won 10 rounds - making them the overall winner of the game. At this point the player score counters both revert back to zero and the next time a player presses their button the first round of an entirely new game will commence.
 
+
 **Game Speed**
+
 In regards to the requirements specifying that the game speeds up, this has been interpreted as meaning that the game speed increases at the beginning of each new round. This is as opposed to increasing the game speed throughout the duration of each round in the game.
 
+
 **Button Player 1 **(Momentary push button)
+
 Player 1 is only permitted to press the player one button while LED LD15 is illuminated. Pressing the button at any other time will immediately result in Player 2 winning the round of the game.
 
+
 **Button Player 2** (Momentary push button)
+
 Player 2 is only permitted to press the player one button while LED LD0 is illuminated. Pressing the button at any other time will immediately result in Player 1 winning the round of the game.
 
 
-## Test Results
+## Cloud Services
 
-Initial testing was found to have somewhat unpredictable results. The one change that appeared to remedy this was writing the decimal places on the 7-segment display. Previously the decimal place was ignored however it was found that writing a blank output had the result of the FPGA circuit behaving as described by the State Machine diagram.
 
-A system crash in combination with a development process failure appeared to have been the cause of some data loss which delayed the demonstration of the finished project. Changes to the development process were implemented to prevent this from recurring and the project was successfully completed.
+## Integrations
 
 
 ## Features Wish List
 
 The attachment of a piezoelectric buzzer or speaker to an output interface of the Basys 3 could be valuable both to testing and to improving the game play experience via audio notifications of game events such as ball hitting and game round points awarding.
+
+
+## Changes Log
+
+
+## Parts List
+
+
+## Getting Started
+
+
+## Testing
+
+Initial testing was found to have somewhat unpredictable results. The one change that appeared to remedy this was writing the decimal places on the 7-segment display. Previously the decimal place was ignored however it was found that writing a blank output had the result of the FPGA circuit behaving as described by the State Machine diagram.
+
+A system crash in combination with a development process failure appeared to have been the cause of some data loss which delayed the demonstration of the finished project. Changes to the development process were implemented to prevent this from recurring and the project was successfully completed.
 
 
 ## Conclusion
