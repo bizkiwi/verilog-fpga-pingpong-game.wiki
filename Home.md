@@ -24,6 +24,18 @@ The requirements specification was transcribed into an overall State Machine dia
 ![Pingpong State Machine Diagram](https://github.com/bizkiwi/verilog-fpga-pingpong-game/blob/main/docs/pingpong-game-state-machine-diagram.jpg)
 
 
+## Test Results
+
+Initial testing was found to have somewhat unpredictable results. The one change that appeared to remedy this was writing the decimal places on the 7-segment display. Previously the decimal place was ignored however it was found that writing a blank output had the result of the FPGA circuit behaving as described by the State Machine diagram.
+
+A system crash in combination with a development process failure appeared to have been the cause of some data loss which delayed the demonstration of the finished project. Changes to the development process were implemented to prevent this from recurring and the project was successfully completed.
+
+
+## Features Wish List
+
+The attachment of a piezoelectric buzzer or speaker to an output interface of the Basys 3 could be valuable both to testing and to improving the game play experience via audio notifications of game events such as ball hitting and game round points awarding.
+
+
 ## Conclusion
 
 This project proved to be a useful exercise for learning how to design, implement and test an FPGA circuit working with an FPGA development board.
