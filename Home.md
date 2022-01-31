@@ -166,9 +166,7 @@ This project was originally completed by **Stephen Julian** in June 2019 as an A
 ## Appendices
 
 ###Appendix A: Verilog Constraints File
-
-`
-## clock signal
+    `## clock signal
 set_property PACKAGE_PIN W5 [get_ports clock_100Mhz]
 	set_property IOSTANDARD LVCMOS33 [get_ports clock_100Mhz]
 	create_clock -add -name sys_clk_pin -period 10.00 -waveform {0 5} [get_ports clock_100Mhz]
