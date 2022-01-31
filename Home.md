@@ -1,4 +1,4 @@
-# Verilog FPGA Pingpong Game wiki
+# Verilog FPGA Pingpong Game Wiki
 
 ## Introduction
 
