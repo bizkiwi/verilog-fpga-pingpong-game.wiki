@@ -4,8 +4,10 @@
 
 The objective of this project was to design and implement an electronic pingpong game using Verilog and the **Basys3 Field Programmable Gate Array (FPGA)** kit.
 
-According to the project requirements document provided:
-“This assignment is to enable the student to extend electrical and electronic knowledge for specialist applications in embedded systems.”
+## Motivation
+
+**According to the project requirements document provided:
+“This assignment is to enable the student to extend electrical and electronic knowledge for specialist applications in embedded systems.”**
 
 **Verilog FPGA Pingpong Game** is published under the **[MIT License](https://choosealicense.com/licenses/mit/)**.
 
