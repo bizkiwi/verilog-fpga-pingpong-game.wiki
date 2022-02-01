@@ -7,9 +7,9 @@ The objective of this project was to design and implement an electronic pingpong
 
 ## Motivation
 
-**According to the project requirements document provided... "this assignment is to enable the student to extend electrical and electronic knowledge for specialist applications in embedded systems."**
+According to the project requirements document provided... "this assignment is to enable the student to extend electrical and electronic knowledge for specialist applications in embedded systems."
 
-**Verilog FPGA Pingpong Game** is published under the **[MIT License](https://choosealicense.com/licenses/mit/)**.
+**Verilog FPGA Pingpong Game is published under the [MIT License](https://choosealicense.com/licenses/mit/)**.
 
 ![Digilent Basys 3 FPGA Board](https://github.com/bizkiwi/verilog-fpga-pingpong-game/blob/main/docs/digilent-basys-3-fpga-board.jpg)
 
