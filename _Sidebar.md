@@ -6,21 +6,11 @@
 
 ## [Requirements    ](#requirements) ##
 
-## [Research    ](#research) ##
-
 ## [Methodology    ](#methodology) ##
-
-## [Verilog Source Code ](#verilog-source-code) ##
-
-## [Cloud Services    ](#cloud-services) ##
-
-## [Integrations    ](#integrations) ##
 
 ## [Features Wish List    ](#features-wish-list) ##
 
-## [Changes Log    ](#changes-log) ##
-
-## [Bill of Materials (BOM)    ](#bill-of-materials-bom) ##
+## [Shopping List    ](#shopping-list) ##
 
 ## [Getting Started    ](#getting-started) ##
 
