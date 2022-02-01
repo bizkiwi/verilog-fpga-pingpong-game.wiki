@@ -80,12 +80,6 @@ Player 1 is only permitted to press the player one button while LED LD15 is illu
 Player 2 is only permitted to press the player one button while LED LD0 is illuminated. Pressing the button at any other time will immediately result in Player 1 winning the round of the game.
 
 
-## Verilog Source Code
-**The code written for the Basys3 FPGA Board consisted of two files:**
-1. The Constraints file (provided in Appendix A)
-2. The Verilog program file (provided in Appendix B)
-
-
 ## Features Wish List
 
 The attachment of a piezoelectric buzzer or speaker to an output interface of the Basys 3 could be valuable both to testing and to improving the game play experience via audio notifications of game events such as ball hitting and game round points awarding.
