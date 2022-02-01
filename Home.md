@@ -4,10 +4,10 @@
 
 The objective of this project was to design and implement an electronic pingpong game using Verilog and the **Basys3 Field Programmable Gate Array (FPGA)** kit.
 
+
 ## Motivation
 
-**According to the project requirements document provided:
-“This assignment is to enable the student to extend electrical and electronic knowledge for specialist applications in embedded systems.”**
+**According to the project requirements document provided... "this assignment is to enable the student to extend electrical and electronic knowledge for specialist applications in embedded systems."**
 
 **Verilog FPGA Pingpong Game** is published under the **[MIT License](https://choosealicense.com/licenses/mit/)**.
 
@@ -18,7 +18,7 @@ The objective of this project was to design and implement an electronic pingpong
 
 The following specification was provided in the project requirements document:
 
-**“It is a game of two players; each player has a push button. Either player can start the game by pressing his/her push button. Eight LEDs represent the position of the ball. The ball movement is indicated by the illumination of the LEDs and the opponent player should press his/her push button only, when the ball is at his end. The ball is considered struck if the player presses the push button while the ball is resident on the last LED at the players end.  The ball should be flying until any player violates the rule. Once violation happens, then a player gets the point. Scores of the players should be displayed on seven segments LED. The speed of the ball’s movement should increase as the game progresses.”**
+**"It is a game of two players; each player has a push button. Either player can start the game by pressing his/her push button. Eight LEDs represent the position of the ball. The ball movement is indicated by the illumination of the LEDs and the opponent player should press his/her push button only, when the ball is at his end. The ball is considered struck if the player presses the push button while the ball is resident on the last LED at the players end.  The ball should be flying until any player violates the rule. Once violation happens, then a player gets the point. Scores of the players should be displayed on seven segments LED. The speed of the ball’s movement should increase as the game progresses."**
 
 
 ## Methodology
@@ -33,9 +33,9 @@ The requirements specification was transcribed into an overall State Machine Dia
 ### Game Rules
 
 **Starting the Game:**
-1. Any player can start a game round by pressing his or her button at which point the “ball” is shown as an illuminated LED heading toward the other player’s side of the board. 
-2. When Player 1 starts the game round by pressing their button the “ball” will first appear as the LED LD04 (W18) illuminated and heading toward Player 2’s side of the board.
-3. When Player 2 starts the game round by pressing their button the “ball” will first appear as the LED LD03 (V19) illuminated and heading toward Player 1’s side of the board.
+1. Any player can start a game round by pressing his or her button at which point the “ball” is shown as an illuminated LED heading toward the other player's side of the board. 
+2. When Player 1 starts the game round by pressing their button the “ball” will first appear as the LED LD04 (W18) illuminated and heading toward Player 2's side of the board.
+3. When Player 2 starts the game round by pressing their button the “ball” will first appear as the LED LD03 (V19) illuminated and heading toward Player 1's side of the board.
 
 
 **Player One's Turn**
@@ -62,19 +62,15 @@ If Player 1 presses their button when the “ball” was on the left-most LED:
 7. The ball moves to the right once more. LD01 (E19) is dimmed and LED LD00 (U16) is illuminated. 
 8. At this point Player 2 must quickly press their button before a timer expires. If the button is not pressed within this time frame then they lose the round and Player 1 scores a point.
 
-
 **Buttons**
 Either player can start the game by pressing his or her button.
 The game is considered over once a player has won 10 rounds - making them the overall winner of the game. At this point the player score counters both revert back to zero and the next time a player presses their button the first round of an entirely new game will commence.
 
-
 **Game Speed**
 In regards to the requirements specifying that the game speeds up, this has been interpreted as meaning that the game speed increases at the beginning of each new round. This is as opposed to increasing the game speed throughout the duration of each round in the game.
 
-
 **Button Player 1** (Momentary push button)
 Player 1 is only permitted to press the player one button while LED LD15 is illuminated. Pressing the button at any other time will immediately result in Player 2 winning the round of the game.
-
 
 **Button Player 2** (Momentary push button)
 Player 2 is only permitted to press the player one button while LED LD0 is illuminated. Pressing the button at any other time will immediately result in Player 1 winning the round of the game.
@@ -129,8 +125,9 @@ The project was completed and functioned correctly as per the provided requireme
 
 ## References
 
-This project was originally completed by **Stephen Julian** in June 2019 as an Assignment for his Embedded Systems paper during study for a **Bachelor of Engineering Technology (Electrical)** degree. This GitHub repository delivers on the intention to publish the project work under the **[MIT Licence](https://choosealicense.com/licenses/mit/)**.
+This project was originally completed by **Stephen Julian** in June 2019 as an Assignment for his Embedded Systems paper during study for a **Bachelor of Engineering Technology (Electrical)** degree. 
 
+**This GitHub repository delivers on the intention to publish the project work under the **[MIT Licence](https://choosealicense.com/licenses/mit/)**.
 
 **While this wiki provides a project summary, the complete original documentation is available in Adobe PDF format below:**
 
