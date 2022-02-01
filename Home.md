@@ -19,9 +19,6 @@ The following specification was provided in the project requirements document:
 **“It is a game of two players; each player has a push button. Either player can start the game by pressing his/her push button. Eight LEDs represent the position of the ball. The ball movement is indicated by the illumination of the LEDs and the opponent player should press his/her push button only, when the ball is at his end. The ball is considered struck if the player presses the push button while the ball is resident on the last LED at the players end.  The ball should be flying until any player violates the rule. Once violation happens, then a player gets the point. Scores of the players should be displayed on seven segments LED. The speed of the ball’s movement should increase as the game progresses.”**
 
 
-## Research
-N/A
-
 ## Methodology
 
 ### State Machine Diagram
@@ -87,24 +84,12 @@ Player 2 is only permitted to press the player one button while LED LD0 is illum
 2. The Verilog program file (provided in Appendix B)
 
 
-## Cloud Services
-N/A
-
-
-## Integrations
-N/A
-
-
 ## Features Wish List
 
 The attachment of a piezoelectric buzzer or speaker to an output interface of the Basys 3 could be valuable both to testing and to improving the game play experience via audio notifications of game events such as ball hitting and game round points awarding.
 
 
-## Changes Log
-N/A
-
-
-## Parts List
+## Shopping List
 
 
 ## Getting Started
