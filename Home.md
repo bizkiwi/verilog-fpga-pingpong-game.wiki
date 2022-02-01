@@ -127,7 +127,7 @@ The project was completed and functioned correctly as per the provided requireme
 
 This project was originally completed by **Stephen Julian** in June 2019 as an Assignment for his Embedded Systems paper during study for a **Bachelor of Engineering Technology (Electrical)** degree. 
 
-**This GitHub repository delivers on the intention to publish the project work under the **[MIT Licence](https://choosealicense.com/licenses/mit/)**.
+**This GitHub repository delivers on the intention to publish the project work under the [MIT Licence](https://choosealicense.com/licenses/mit/)**.
 
 **While this wiki provides a project summary, the complete original documentation is available in Adobe PDF format below:**
 
