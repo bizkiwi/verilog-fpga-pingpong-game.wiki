@@ -76,7 +76,7 @@ Player 1 is only permitted to press the player one button while LED LD15 is illu
 Player 2 is only permitted to press the player one button while LED LD0 is illuminated. Pressing the button at any other time will immediately result in Player 1 winning the round of the game.
 
 
-## Features Wish List
+## Wishing List
 
 The attachment of a piezoelectric buzzer or speaker to an output interface of the Basys 3 could be valuable both to testing and to improving the game play experience via audio notifications of game events such as ball hitting and game round points awarding.
 
@@ -88,7 +88,7 @@ The attachment of a piezoelectric buzzer or speaker to an output interface of th
 Before starting, read the original **[Project Report](https://drive.google.com/file/d/1WB_GwKpUb5JeYFZucEaKK7qPAn95BG8X/view?usp=sharing)** to access more complete documentation than this Wiki otherwise provides.
 
 
-## Testing
+## Testing List
 
 Initial testing was found to have somewhat unpredictable results. The one change that appeared to remedy this was writing the decimal places on the 7-segment display. Previously the decimal place was ignored however it was found that writing a blank output had the result of the FPGA circuit behaving as described by the State Machine diagram.
 
@@ -125,7 +125,7 @@ The project was completed and functioned correctly as per the provided requireme
 
 ## References
 
-This project was originally completed by **Stephen Julian** in June 2019 as an Assignment for his Embedded Systems paper during study for a **Bachelor of Engineering Technology (Electrical)** degree. 
+**This project was originally completed by Stephen Julian in June 2019 as an Assignment for his Embedded Systems paper during study for a Bachelor of Engineering Technology (Electrical) degree.**
 
 **This GitHub repository delivers on the intention to publish the project work under the [MIT Licence](https://choosealicense.com/licenses/mit/)**.
 
