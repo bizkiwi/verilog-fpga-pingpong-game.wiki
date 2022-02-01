@@ -8,13 +8,13 @@
 
 ## [Methodology    ](#methodology) ##
 
-## [Features Wish List    ](#features-wish-list) ##
+## [Wishing List    ](#wishing-list) ##
 
 ## [Shopping List    ](#shopping-list) ##
 
 ## [Getting Started    ](#getting-started) ##
 
-## [Testing    ](#testing) ##
+## [Testing List    ](#testing-list) ##
 
 ## [Conclusion    ](#conclusion) ##
 
