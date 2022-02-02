@@ -8,11 +8,11 @@
 
 ## [Methodology    ](#methodology) ##
 
-## [Wishing List    ](#wishing-list) ##
+## [Wish List    ](#wish-list) ##
 
 ## [Shopping List    ](#shopping-list) ##
 
-## [Getting Started    ](#getting-started) ##
+## [Starting List    ](#starting-list) ##
 
 ## [Testing List    ](#testing-list) ##
 
@@ -20,7 +20,7 @@
 
 ## [Resources    ](#resources) ##
 
-## [List of Figures    ](#list-of-figures) ##
+## [Figures    ](#figures) ##
 
 ## [References    ](#references) ##
 
